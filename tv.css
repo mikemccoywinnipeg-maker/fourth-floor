@@ -12,7 +12,7 @@ button:focus{outline:none}button:focus-visible,.keys button:focus{outline:.28rem
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
 #snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 /* title */
-.title .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,16,22,.86),rgba(7,16,22,.25) 46%,transparent 60%)}
+.title>.fill{left:19%;width:100%}.title .shade{position:absolute;inset:0;background:linear-gradient(90deg,#14181d 19%,rgba(20,24,29,.72) 34%,rgba(20,24,29,.12) 52%,transparent 62%)}.title{background:#14181d}
 .title .copy{position:absolute;left:6rem;top:0;bottom:0;width:38rem;display:flex;flex-direction:column;justify-content:center}
 .title h1{font-size:9rem;line-height:.9}.title .copy>p{font-size:1.9rem;line-height:1.4;color:var(--dim);margin:1.8rem 0 2.8rem;max-width:32rem}
 .title .acts{display:grid;gap:.9rem;width:25rem}
@@ -26,7 +26,7 @@ button:focus{outline:none}button:focus-visible,.keys button:focus{outline:.28rem
 .seat.on{background:var(--ivory);color:var(--ink)}.seat b{font:400 2.1rem/1.05 var(--disp);overflow-wrap:anywhere}
 /* slides */
 .slide .pic{position:absolute;inset:0;overflow:hidden}.slide .pic img{animation:push 16s ease-out both}@keyframes push{from{transform:scale(1.08)}to{transform:none}}
-.slide .pic.z img{transform-origin:62% 42%;animation:zoom 16s ease-out both}@keyframes zoom{from{transform:scale(1.25)}to{transform:scale(2.1)}}
+.slide .pic.z img{transform-origin:56.9% 46.6%;animation:zoom 16s ease-out both}@keyframes zoom{from{transform:scale(1.05)}to{transform:scale(3.4)}}
 .slide .txt{position:absolute;left:0;right:0;bottom:0;padding:10rem 8rem 4rem;background:linear-gradient(transparent,rgba(5,14,12,.94) 46%)}
 .slide .txt p{font-size:2.35rem;line-height:1.4;max-width:76rem;text-wrap:pretty}.slide .row{margin-top:1.9rem}
 .slide.face{background:#1b140e}.slide.face .pic{right:auto;width:44%}.slide.face .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 62%,#1b140e)}
@@ -105,7 +105,7 @@ button:focus{outline:none}button:focus-visible,.keys button:focus{outline:.28rem
 .score{padding:3.4rem 6rem;background:linear-gradient(90deg,rgba(7,16,14,.95) 55%,rgba(7,16,14,.5))}.score h2{font-size:5.6rem}.score dl{display:flex;gap:4rem;margin:2rem 0}.score dt{color:var(--brass);font-size:1.5rem}.score dd{margin:0;font:3.8rem/1.1 var(--disp)}.score .say{font-size:1.9rem;max-width:58rem;margin-top:1rem}.pv{display:grid;grid-template-columns:repeat(2,24rem);gap:.6rem 2rem;margin:1rem 0 2.2rem}.pv div{display:flex;justify-content:space-between;gap:1rem;border-bottom:.1rem solid rgba(245,234,211,.2);padding:.4rem 0}.pv b.y{color:#a9e0bd}.pv b{color:var(--dim)}
 #toast{position:fixed;z-index:20;left:50%;top:1.6rem;transform:translate(-50%,-2rem);padding:1rem 2.2rem;background:var(--brass);color:#241405;font-weight:700;font-size:1.6rem;opacity:0;pointer-events:none;transition:.3s;max-width:92vw;text-align:center}#toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media (max-aspect-ratio:1/1){html{font-size:clamp(9.6px,2.55vw,14px)}body{font-size:1.65rem}#app,#layer{width:100%;height:100%}.screen,.ov{overflow-y:auto}.btn,.bar .btn,.tabs .btn{min-height:44px}
+@media (max-aspect-ratio:1/1){.title>.fill{left:0}html{font-size:clamp(9.6px,2.55vw,14px)}body{font-size:1.65rem}#app,#layer{width:100%;height:100%}.screen,.ov{overflow-y:auto}.btn,.bar .btn,.tabs .btn{min-height:44px}
 .title .copy{left:2rem;right:2rem;width:auto;justify-content:flex-end;padding-bottom:3rem}.title h1{font-size:6.4rem}.title .shade{background:linear-gradient(transparent 20%,rgba(7,16,22,.95) 70%)}.title .acts{width:100%}
 .join{padding:2rem}.join .cols{grid-template-columns:1fr;gap:2rem}.seats{grid-template-columns:1fr 1fr}
 .slide .txt{padding:9rem 2rem 2.4rem}.slide .txt p{font-size:1.9rem}.slide h2{font-size:4.6rem}.slide.face .pic{width:100%;bottom:45%}.slide.face .pic::after{background:linear-gradient(transparent 60%,#1b140e)}.slide.face .txt{left:0;top:50%;padding:2rem}
