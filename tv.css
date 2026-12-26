@@ -114,3 +114,5 @@ button:focus{outline:none}button:focus-visible,.keys button:focus{outline:.28rem
 .look{grid-template-columns:minmax(0,1fr);gap:2rem;padding:1.6rem;align-content:start}.look .obj{max-height:none}.paper,.quote,.look .obj>img{width:100%;height:auto;max-height:none;padding:1.8rem}.look .obj>img{padding:0}.look h3{font-size:3rem}
 .talk .port{position:relative;width:100%;height:34rem}.talk .port::after{background:linear-gradient(transparent 60%,#1b140e)}.talk .pane{position:static;padding:1.6rem}.talk .ans p{font-size:1.9rem}.qs{grid-template-columns:1fr}
 .book,.solve{padding:1.6rem}.tabs{flex-wrap:wrap}.tabs h3{flex:1 0 100%}.cards{grid-template-columns:1fr 1fr}.folk{grid-template-columns:1fr}.tl{columns:1}.page{overflow:visible}.story{width:auto;padding:1.6rem;font-size:1.8rem}.liftp{flex-direction:column;gap:2rem}.box{width:calc(100% - 2.8rem);padding:2rem}.votes{grid-template-columns:1fr 1fr}.score{padding:2rem}.score h2{font-size:4rem}.score dl{gap:2rem}.pv{grid-template-columns:1fr}}
+
+.title .copy:has(.acts>:nth-child(4)) h1{font-size:6.6rem}.title .copy:has(.acts>:nth-child(4)) .acts{gap:.7rem}
