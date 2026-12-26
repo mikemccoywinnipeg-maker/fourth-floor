@@ -1,0 +1,15 @@
+@font-face{font-family:Della;src:url(fonts/della-respira-400.woff2);font-display:swap}
+@font-face{font-family:Franklin;src:url(fonts/libre-franklin-400.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Franklin;src:url(fonts/libre-franklin-600.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Franklin;src:url(fonts/libre-franklin-700.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:Typed;src:url(fonts/special-elite-400.woff2);font-display:swap}
+@font-face{font-family:"La Belle Aurore";src:url(fonts/la-belle-aurore-400.woff2);font-display:swap}
+@font-face{font-family:"Homemade Apple";src:url(fonts/homemade-apple-400.woff2);font-display:swap}
+@font-face{font-family:Nothing;src:url(fonts/nothing-you-could-do-400.woff2);font-display:swap}
+/* Theme "After midnight at the Marchmont": lobby green, oxblood carpet, ivory paper, brass */
+:root{color-scheme:dark;--green:#0c251e;--deep:#071612;--moss:#17443a;--ox:#8c1c26;--ivory:#f5ead3;--brass:#dfae57;--dim:#c2b697;--ink:#241812;
+--disp:Della,"Goudy Old Style",Georgia,serif;--text:Franklin,"Franklin Gothic Medium",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+h1,h2,h3,h4,p,ul{margin:0}h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.06;text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+img{display:block}
